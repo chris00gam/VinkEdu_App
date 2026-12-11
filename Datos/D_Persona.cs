@@ -59,10 +59,11 @@ namespace VinkEdu_App.Datos
             using SqlConnection con = Conexion.ObtenerConexion();
             using SqlCommand cmd = new SqlCommand("DELETE FROM PERSONAS WHERE id_persona = @id", con);
             cmd.Parameters.AddWithValue("@id", id);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
 
-        // Los datos vacíos se mandan como NULL (DBNull.Value)
+       
         private void AgregarParametros(SqlCommand cmd, E_Persona p)
         {
             cmd.Parameters.AddWithValue("@ci", p.Ci);

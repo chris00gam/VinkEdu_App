@@ -8,7 +8,7 @@ namespace VinkEdu_App.Presentacion
     public partial class FrmPersonas : Form
     {
         private readonly D_Persona datos = new D_Persona();
-        private int idSeleccionado = 0;   // 0 = persona nueva
+        private int idSeleccionado = 0;   
 
         public FrmPersonas()
         {
@@ -41,7 +41,7 @@ namespace VinkEdu_App.Presentacion
             catch (SqlException ex) { MessageBox.Show("Error al cargar tutores: " + ex.Message, "Error SQL", MessageBoxButtons.OK, MessageBoxIcon.Error); }
         }
 
-        // Arma un objeto E_Persona con lo que hay en el formulario
+        
         private E_Persona LeerFormulario()
         {
             int idTutor = Convert.ToInt32(cboTutor.SelectedValue);
@@ -72,7 +72,7 @@ namespace VinkEdu_App.Presentacion
             if (p.FechaNacimiento >= DateTime.Today) { errorProvider1.SetError(dtpNacimiento, "Fecha de nacimiento no válida"); ok = false; }
             if (p.Correo != null && !p.Correo.Contains("@")) { errorProvider1.SetError(txtCorreo, "Correo no válido"); ok = false; }
 
-            // Regla ética: un menor necesita tutor y su autorización firmada
+            
             if (p.EsMenor())
             {
                 if (p.IdTutor == null) { errorProvider1.SetError(cboTutor, "Un menor de edad necesita un tutor"); ok = false; }
@@ -126,7 +126,7 @@ namespace VinkEdu_App.Presentacion
             }
             catch (SqlException ex)
             {
-                // 547 = la FK no deja borrar porque tiene inscripciones
+             
                 if (ex.Number == 547)
                     MessageBox.Show("No se puede eliminar: tiene inscripciones registradas. Desactive su inscripción.", "Integridad referencial", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 else
@@ -167,7 +167,6 @@ namespace VinkEdu_App.Presentacion
             MostrarEdad();
         }
 
-        // Muestra la edad y activa los datos del tutor solo si es menor
         private void MostrarEdad()
         {
             E_Persona p = new E_Persona { FechaNacimiento = dtpNacimiento.Value.Date };

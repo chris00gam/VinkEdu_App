@@ -48,7 +48,7 @@
             ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
             SuspendLayout();
 
-            // lblCi
+            
             lblCi.AutoSize = true;
             lblCi.Location = new Point(25, 20);
             lblCi.Name = "lblCi";
@@ -56,13 +56,13 @@
             lblCi.TabIndex = 0;
             lblCi.Text = "CI:";
 
-            // txtCi
+            
             txtCi.Location = new Point(25, 38);
             txtCi.Name = "txtCi";
             txtCi.Size = new Size(130, 23);
             txtCi.TabIndex = 1;
 
-            // lblNombre
+            
             lblNombre.AutoSize = true;
             lblNombre.Location = new Point(175, 20);
             lblNombre.Name = "lblNombre";
@@ -70,13 +70,13 @@
             lblNombre.TabIndex = 2;
             lblNombre.Text = "Nombre:";
 
-            // txtNombre
+         
             txtNombre.Location = new Point(175, 38);
             txtNombre.Name = "txtNombre";
             txtNombre.Size = new Size(180, 23);
             txtNombre.TabIndex = 3;
 
-            // lblApellido
+         
             lblApellido.AutoSize = true;
             lblApellido.Location = new Point(375, 20);
             lblApellido.Name = "lblApellido";
@@ -84,13 +84,12 @@
             lblApellido.TabIndex = 4;
             lblApellido.Text = "Apellido:";
 
-            // txtApellido
+            
             txtApellido.Location = new Point(375, 38);
             txtApellido.Name = "txtApellido";
             txtApellido.Size = new Size(180, 23);
             txtApellido.TabIndex = 5;
 
-            // lblTelefono
             lblTelefono.AutoSize = true;
             lblTelefono.Location = new Point(575, 20);
             lblTelefono.Name = "lblTelefono";
@@ -98,13 +97,12 @@
             lblTelefono.TabIndex = 6;
             lblTelefono.Text = "Teléfono:";
 
-            // txtTelefono
             txtTelefono.Location = new Point(575, 38);
             txtTelefono.Name = "txtTelefono";
             txtTelefono.Size = new Size(130, 23);
             txtTelefono.TabIndex = 7;
 
-            // lblCorreo
+            
             lblCorreo.AutoSize = true;
             lblCorreo.Location = new Point(725, 20);
             lblCorreo.Name = "lblCorreo";
@@ -112,13 +110,13 @@
             lblCorreo.TabIndex = 8;
             lblCorreo.Text = "Correo:";
 
-            // txtCorreo
+            
             txtCorreo.Location = new Point(725, 38);
             txtCorreo.Name = "txtCorreo";
             txtCorreo.Size = new Size(180, 23);
             txtCorreo.TabIndex = 9;
 
-            // lblNacimiento
+            
             lblNacimiento.AutoSize = true;
             lblNacimiento.Location = new Point(25, 75);
             lblNacimiento.Name = "lblNacimiento";
@@ -126,7 +124,6 @@
             lblNacimiento.TabIndex = 10;
             lblNacimiento.Text = "Fecha de nacimiento:";
 
-            // dtpNacimiento
             dtpNacimiento.Format = DateTimePickerFormat.Short;
             dtpNacimiento.Location = new Point(25, 93);
             dtpNacimiento.Name = "dtpNacimiento";
@@ -134,7 +131,6 @@
             dtpNacimiento.TabIndex = 11;
             dtpNacimiento.ValueChanged += dtpNacimiento_ValueChanged;
 
-            // lblEdad
             lblEdad.AutoSize = true;
             lblEdad.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblEdad.Location = new Point(175, 96);
@@ -143,7 +139,7 @@
             lblEdad.TabIndex = 12;
             lblEdad.Text = "Edad:";
 
-            // chkAntecedentes
+           
             chkAntecedentes.AutoSize = true;
             chkAntecedentes.Location = new Point(290, 95);
             chkAntecedentes.Name = "chkAntecedentes";
@@ -152,14 +148,13 @@
             chkAntecedentes.Text = "Presentó certificado de antecedentes";
             chkAntecedentes.UseVisualStyleBackColor = true;
 
-            // dtpAntecedentes
+           
             dtpAntecedentes.Format = DateTimePickerFormat.Short;
             dtpAntecedentes.Location = new Point(525, 93);
             dtpAntecedentes.Name = "dtpAntecedentes";
             dtpAntecedentes.Size = new Size(130, 23);
             dtpAntecedentes.TabIndex = 14;
 
-            // grpTutor
             grpTutor.Controls.Add(chkAutorizacion);
             grpTutor.Controls.Add(cboTutor);
             grpTutor.Location = new Point(25, 130);
@@ -169,7 +164,7 @@
             grpTutor.TabStop = false;
             grpTutor.Text = "Datos del tutor (solo menores de edad)";
 
-            // cboTutor
+           
             cboTutor.DropDownStyle = ComboBoxStyle.DropDownList;
             cboTutor.FormattingEnabled = true;
             cboTutor.Location = new Point(20, 24);
@@ -177,7 +172,7 @@
             cboTutor.Size = new Size(280, 23);
             cboTutor.TabIndex = 0;
 
-            // chkAutorizacion
+         
             chkAutorizacion.AutoSize = true;
             chkAutorizacion.Location = new Point(330, 26);
             chkAutorizacion.Name = "chkAutorizacion";
@@ -186,7 +181,7 @@
             chkAutorizacion.Text = "Autorización del tutor firmada";
             chkAutorizacion.UseVisualStyleBackColor = true;
 
-            // btnNuevo
+         
             btnNuevo.Location = new Point(25, 205);
             btnNuevo.Name = "btnNuevo";
             btnNuevo.Size = new Size(100, 30);
@@ -195,7 +190,7 @@
             btnNuevo.UseVisualStyleBackColor = true;
             btnNuevo.Click += btnNuevo_Click;
 
-            // btnGuardar
+            
             btnGuardar.Location = new Point(140, 205);
             btnGuardar.Name = "btnGuardar";
             btnGuardar.Size = new Size(100, 30);
@@ -204,7 +199,6 @@
             btnGuardar.UseVisualStyleBackColor = true;
             btnGuardar.Click += btnGuardar_Click;
 
-            // btnEliminar
             btnEliminar.Location = new Point(255, 205);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(100, 30);
@@ -213,7 +207,7 @@
             btnEliminar.UseVisualStyleBackColor = true;
             btnEliminar.Click += btnEliminar_Click;
 
-            // lblBuscar
+            
             lblBuscar.AutoSize = true;
             lblBuscar.Location = new Point(540, 212);
             lblBuscar.Name = "lblBuscar";
@@ -221,14 +215,13 @@
             lblBuscar.TabIndex = 19;
             lblBuscar.Text = "Buscar por nombre o CI:";
 
-            // txtBuscar
+           
             txtBuscar.Location = new Point(680, 209);
             txtBuscar.Name = "txtBuscar";
             txtBuscar.Size = new Size(225, 23);
             txtBuscar.TabIndex = 20;
             txtBuscar.TextChanged += txtBuscar_TextChanged;
 
-            // dgvPersonas
             dgvPersonas.AllowUserToAddRows = false;
             dgvPersonas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvPersonas.Location = new Point(25, 250);
@@ -239,10 +232,8 @@
             dgvPersonas.TabIndex = 21;
             dgvPersonas.CellClick += dgvPersonas_CellClick;
 
-            // errorProvider1
             errorProvider1.ContainerControl = this;
 
-            // FrmPersonas
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(930, 500);

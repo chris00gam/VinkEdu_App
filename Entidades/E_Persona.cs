@@ -14,7 +14,6 @@
         public int? IdTutor { get; set; }
         public bool AutorizacionTutor { get; set; }
 
-        // Calcula la edad con la fecha de nacimiento
         public int Edad()
         {
             int edad = DateTime.Today.Year - FechaNacimiento.Year;

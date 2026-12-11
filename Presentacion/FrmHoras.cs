@@ -113,12 +113,12 @@ namespace VinkEdu_App.Presentacion
                 if (!double.TryParse(texto, out double horas))
                 {
                     errorProvider1.SetError(txtHoras, "Solo números");
-                    throw new ArgumentException("Las horas deben ser un número. Ejemplo: 2,5");
+                    throw new ArgumentException("Las horas deben ser un número. ");
                 }
                 if (horas <= 0 || horas > 12)
                 {
                     errorProvider1.SetError(txtHoras, "Entre 0 y 12");
-                    throw new ArgumentException("Las horas deben ser mayores a 0 y como máximo 12 por día.");
+                    throw new ArgumentException("Las horas deben ser mayores a 0 y menores de 12 por día.");
                 }
                 if (txtActividad.Text.Trim() == "")
                 {
@@ -131,7 +131,7 @@ namespace VinkEdu_App.Presentacion
                 if (EsFueraDeLoNormal(horas, out double umbral))
                 {
                     DialogResult r = MessageBox.Show(
-                        $"Este registro ({horas} h) supera el umbral normal de esta persona ({umbral:F2} h).\n¿Desea guardarlo igual?",
+                        $"Este registro ({horas} h) supera el horario normal de esta persona ({umbral:F2} h). Deseas registrarlo de todas formas?",
                         "Alerta del modelo", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
                     if (r == DialogResult.No) return;
                 }

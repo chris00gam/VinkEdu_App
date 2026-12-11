@@ -1,7 +1,5 @@
-﻿namespace VinkEdu_App.Entidades
-{
-    // Clase abstracta: no se puede crear un "Participante" directo,
-    // solo sus hijos: Voluntario, Pasante o Practicante.
+﻿namespace VinkEdu_App.Entidades;
+
     public abstract class Participante
     {
         public abstract string Tipo { get; }
@@ -12,7 +10,7 @@
             return $"{Tipo}: meta sugerida de {MetaSugerida()} horas";
         }
 
-        // Crea el hijo correcto según el nombre del tipo
+       
         public static Participante Crear(string tipo)
         {
             if (tipo == "Pasante") return new Pasante();
@@ -38,4 +36,3 @@
         public override string Tipo => "Practicante";
         public override decimal MetaSugerida() => 120;
     }
-}

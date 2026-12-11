@@ -26,6 +26,7 @@ namespace VinkEdu_App.Datos
             cmd.Parameters.AddWithValue("@nueva", nueva);
             cmd.Parameters.AddWithValue("@usuario", usuario);
             cmd.Parameters.AddWithValue("@actual", actual);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
     }

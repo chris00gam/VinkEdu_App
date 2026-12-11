@@ -27,7 +27,9 @@ namespace VinkEdu_App.Datos
             cmd.Parameters.AddWithValue("@fecha", r.Fecha);
             cmd.Parameters.AddWithValue("@horas", r.Horas);
             cmd.Parameters.AddWithValue("@actividad", r.Actividad);
-            return cmd.ExecuteNonQuery() > 0;
+            con.Open();
+
+                return cmd.ExecuteNonQuery() > 0;
         }
     }
 }

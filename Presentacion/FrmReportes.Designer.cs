@@ -41,7 +41,7 @@
             ((System.ComponentModel.ISupportInitialize)nudMinimo).BeginInit();
             SuspendLayout();
 
-            // tabControl1
+           
             tabControl1.Controls.Add(tabTotal);
             tabControl1.Controls.Add(tabPromedio);
             tabControl1.Controls.Add(tabTipos);
@@ -53,7 +53,6 @@
             tabControl1.Size = new Size(750, 420);
             tabControl1.TabIndex = 0;
 
-            // tabTotal
             tabTotal.Controls.Add(dgvTotal);
             tabTotal.Location = new Point(4, 24);
             tabTotal.Name = "tabTotal";
@@ -63,7 +62,7 @@
             tabTotal.Text = "Total de horas";
             tabTotal.UseVisualStyleBackColor = true;
 
-            // dgvTotal
+          
             dgvTotal.AllowUserToAddRows = false;
             dgvTotal.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvTotal.Dock = DockStyle.Fill;
@@ -73,7 +72,6 @@
             dgvTotal.Size = new Size(736, 386);
             dgvTotal.TabIndex = 0;
 
-            // tabPromedio
             tabPromedio.Controls.Add(dgvPromedio);
             tabPromedio.Location = new Point(4, 24);
             tabPromedio.Name = "tabPromedio";
@@ -83,7 +81,7 @@
             tabPromedio.Text = "Promedio";
             tabPromedio.UseVisualStyleBackColor = true;
 
-            // dgvPromedio
+            
             dgvPromedio.AllowUserToAddRows = false;
             dgvPromedio.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvPromedio.Dock = DockStyle.Fill;
@@ -93,7 +91,7 @@
             dgvPromedio.Size = new Size(736, 386);
             dgvPromedio.TabIndex = 0;
 
-            // tabTipos
+         
             tabTipos.Controls.Add(dgvTipos);
             tabTipos.Location = new Point(4, 24);
             tabTipos.Name = "tabTipos";
@@ -103,7 +101,7 @@
             tabTipos.Text = "Por tipo";
             tabTipos.UseVisualStyleBackColor = true;
 
-            // dgvTipos
+          
             dgvTipos.AllowUserToAddRows = false;
             dgvTipos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvTipos.Dock = DockStyle.Fill;
@@ -112,8 +110,6 @@
             dgvTipos.ReadOnly = true;
             dgvTipos.Size = new Size(736, 386);
             dgvTipos.TabIndex = 0;
-
-            // tabMasDe
             tabMasDe.Controls.Add(btnFiltrar);
             tabMasDe.Controls.Add(nudMinimo);
             tabMasDe.Controls.Add(lblMinimo);
@@ -126,7 +122,6 @@
             tabMasDe.Text = "Más de X horas";
             tabMasDe.UseVisualStyleBackColor = true;
 
-            // lblMinimo
             lblMinimo.AutoSize = true;
             lblMinimo.Location = new Point(15, 16);
             lblMinimo.Name = "lblMinimo";
@@ -134,14 +129,13 @@
             lblMinimo.TabIndex = 0;
             lblMinimo.Text = "Mínimo de horas:";
 
-            // nudMinimo
+            
             nudMinimo.Location = new Point(115, 14);
             nudMinimo.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             nudMinimo.Name = "nudMinimo";
             nudMinimo.Size = new Size(90, 23);
             nudMinimo.TabIndex = 1;
 
-            // btnFiltrar
             btnFiltrar.Location = new Point(220, 12);
             btnFiltrar.Name = "btnFiltrar";
             btnFiltrar.Size = new Size(90, 26);
@@ -150,7 +144,6 @@
             btnFiltrar.UseVisualStyleBackColor = true;
             btnFiltrar.Click += btnFiltrar_Click;
 
-            // dgvMasDe
             dgvMasDe.AllowUserToAddRows = false;
             dgvMasDe.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvMasDe.Dock = DockStyle.Bottom;
@@ -160,7 +153,7 @@
             dgvMasDe.Size = new Size(736, 340);
             dgvMasDe.TabIndex = 3;
 
-            // FrmReportes
+          
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(750, 420);

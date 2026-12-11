@@ -40,7 +40,7 @@ namespace VinkEdu_App.Presentacion
             dgvInscripciones.DataSource = datos.Listar();
         }
 
-        // Polimorfismo: cada tipo de participante sugiere su propia meta
+        
         private void SugerirMeta()
         {
             if (cargando || cboTipo.SelectedIndex < 0) return;
@@ -109,7 +109,7 @@ namespace VinkEdu_App.Presentacion
                 return;
             }
             DialogResult r = MessageBox.Show("La inscripción dejará de aparecer, pero sus horas se conservan. ¿Continuar?",
-                "Eliminación lógica", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                "Confirmar?", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (r == DialogResult.No) return;
 
             try

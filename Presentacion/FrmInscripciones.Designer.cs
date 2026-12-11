@@ -34,7 +34,6 @@
             ((System.ComponentModel.ISupportInitialize)dgvInscripciones).BeginInit();
             SuspendLayout();
 
-            // lblPersona
             lblPersona.AutoSize = true;
             lblPersona.Location = new Point(25, 20);
             lblPersona.Name = "lblPersona";
@@ -42,7 +41,6 @@
             lblPersona.TabIndex = 0;
             lblPersona.Text = "Persona:";
 
-            // cboPersona
             cboPersona.DropDownStyle = ComboBoxStyle.DropDownList;
             cboPersona.FormattingEnabled = true;
             cboPersona.Location = new Point(25, 38);
@@ -50,7 +48,7 @@
             cboPersona.Size = new Size(250, 23);
             cboPersona.TabIndex = 1;
 
-            // lblTipo
+           
             lblTipo.AutoSize = true;
             lblTipo.Location = new Point(295, 20);
             lblTipo.Name = "lblTipo";
@@ -58,7 +56,7 @@
             lblTipo.TabIndex = 2;
             lblTipo.Text = "Tipo:";
 
-            // cboTipo
+           
             cboTipo.DropDownStyle = ComboBoxStyle.DropDownList;
             cboTipo.FormattingEnabled = true;
             cboTipo.Location = new Point(295, 38);
@@ -67,7 +65,7 @@
             cboTipo.TabIndex = 3;
             cboTipo.SelectedIndexChanged += cboTipo_SelectedIndexChanged;
 
-            // lblMeta
+            
             lblMeta.AutoSize = true;
             lblMeta.Location = new Point(495, 20);
             lblMeta.Name = "lblMeta";
@@ -75,7 +73,7 @@
             lblMeta.TabIndex = 4;
             lblMeta.Text = "Meta horas:";
 
-            // nudMeta
+           
             nudMeta.DecimalPlaces = 2;
             nudMeta.Location = new Point(495, 38);
             nudMeta.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
@@ -85,7 +83,7 @@
             nudMeta.TabIndex = 5;
             nudMeta.Value = new decimal(new int[] { 1, 0, 0, 0 });
 
-            // btnInscribir
+           
             btnInscribir.Location = new Point(625, 35);
             btnInscribir.Name = "btnInscribir";
             btnInscribir.Size = new Size(120, 28);
@@ -94,7 +92,7 @@
             btnInscribir.UseVisualStyleBackColor = true;
             btnInscribir.Click += btnInscribir_Click;
 
-            // lblSugerencia
+           
             lblSugerencia.AutoSize = true;
             lblSugerencia.Font = new Font("Segoe UI", 9F, FontStyle.Italic);
             lblSugerencia.ForeColor = Color.DarkSlateBlue;
@@ -103,7 +101,7 @@
             lblSugerencia.Size = new Size(0, 15);
             lblSugerencia.TabIndex = 7;
 
-            // dgvInscripciones
+          
             dgvInscripciones.AllowUserToAddRows = false;
             dgvInscripciones.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvInscripciones.Location = new Point(25, 100);
@@ -114,7 +112,6 @@
             dgvInscripciones.TabIndex = 8;
             dgvInscripciones.CellClick += dgvInscripciones_CellClick;
 
-            // lblEstado
             lblEstado.AutoSize = true;
             lblEstado.Location = new Point(25, 352);
             lblEstado.Name = "lblEstado";
@@ -122,7 +119,6 @@
             lblEstado.TabIndex = 9;
             lblEstado.Text = "Estado:";
 
-            // cboEstado
             cboEstado.DropDownStyle = ComboBoxStyle.DropDownList;
             cboEstado.FormattingEnabled = true;
             cboEstado.Items.AddRange(new object[] { "Activo", "Finalizado", "Retirado" });
@@ -131,7 +127,7 @@
             cboEstado.Size = new Size(150, 23);
             cboEstado.TabIndex = 10;
 
-            // btnCambiarEstado
+       
             btnCambiarEstado.Location = new Point(245, 346);
             btnCambiarEstado.Name = "btnCambiarEstado";
             btnCambiarEstado.Size = new Size(130, 28);
@@ -140,7 +136,6 @@
             btnCambiarEstado.UseVisualStyleBackColor = true;
             btnCambiarEstado.Click += btnCambiarEstado_Click;
 
-            // btnDesactivar
             btnDesactivar.Location = new Point(585, 346);
             btnDesactivar.Name = "btnDesactivar";
             btnDesactivar.Size = new Size(160, 28);
@@ -149,7 +144,7 @@
             btnDesactivar.UseVisualStyleBackColor = true;
             btnDesactivar.Click += btnDesactivar_Click;
 
-            // FrmInscripciones
+            
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(770, 395);

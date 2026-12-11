@@ -1,6 +1,6 @@
 ﻿namespace VinkEdu_App.Entidades
 {
-    // H(t) = m·t + b por mínimos cuadrados
+   
     public class RegresionLineal : IModeloMatematico
     {
         public double Pendiente { get; private set; }

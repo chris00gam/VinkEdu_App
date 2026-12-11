@@ -37,7 +37,7 @@
             ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
             SuspendLayout();
 
-            // lblInscripcion
+        
             lblInscripcion.AutoSize = true;
             lblInscripcion.Location = new Point(25, 20);
             lblInscripcion.Name = "lblInscripcion";
@@ -45,7 +45,7 @@
             lblInscripcion.TabIndex = 0;
             lblInscripcion.Text = "Inscripción:";
 
-            // cboInscripcion
+            
             cboInscripcion.DropDownStyle = ComboBoxStyle.DropDownList;
             cboInscripcion.FormattingEnabled = true;
             cboInscripcion.Location = new Point(25, 38);
@@ -54,7 +54,7 @@
             cboInscripcion.TabIndex = 1;
             cboInscripcion.SelectedIndexChanged += cboInscripcion_SelectedIndexChanged;
 
-            // lblFecha
+           
             lblFecha.AutoSize = true;
             lblFecha.Location = new Point(385, 20);
             lblFecha.Name = "lblFecha";
@@ -62,14 +62,14 @@
             lblFecha.TabIndex = 2;
             lblFecha.Text = "Fecha:";
 
-            // dtpFecha
+            
             dtpFecha.Format = DateTimePickerFormat.Short;
             dtpFecha.Location = new Point(385, 38);
             dtpFecha.Name = "dtpFecha";
             dtpFecha.Size = new Size(120, 23);
             dtpFecha.TabIndex = 3;
 
-            // lblHoras
+           
             lblHoras.AutoSize = true;
             lblHoras.Location = new Point(525, 20);
             lblHoras.Name = "lblHoras";
@@ -77,13 +77,12 @@
             lblHoras.TabIndex = 4;
             lblHoras.Text = "Horas:";
 
-            // txtHoras
+           
             txtHoras.Location = new Point(525, 38);
             txtHoras.Name = "txtHoras";
             txtHoras.Size = new Size(90, 23);
             txtHoras.TabIndex = 5;
 
-            // lblActividad
             lblActividad.AutoSize = true;
             lblActividad.Location = new Point(25, 75);
             lblActividad.Name = "lblActividad";
@@ -91,13 +90,12 @@
             lblActividad.TabIndex = 6;
             lblActividad.Text = "Actividad realizada:";
 
-            // txtActividad
             txtActividad.Location = new Point(25, 93);
             txtActividad.Name = "txtActividad";
             txtActividad.Size = new Size(440, 23);
             txtActividad.TabIndex = 7;
 
-            // btnRegistrar
+           
             btnRegistrar.Location = new Point(485, 90);
             btnRegistrar.Name = "btnRegistrar";
             btnRegistrar.Size = new Size(130, 28);
@@ -106,7 +104,7 @@
             btnRegistrar.UseVisualStyleBackColor = true;
             btnRegistrar.Click += btnRegistrar_Click;
 
-            // dgvHoras
+         
             dgvHoras.AllowUserToAddRows = false;
             dgvHoras.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvHoras.Location = new Point(25, 135);
@@ -115,7 +113,7 @@
             dgvHoras.Size = new Size(590, 190);
             dgvHoras.TabIndex = 9;
 
-            // lblProgreso
+           
             lblProgreso.AutoSize = true;
             lblProgreso.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblProgreso.Location = new Point(25, 340);
@@ -123,13 +121,12 @@
             lblProgreso.Size = new Size(0, 15);
             lblProgreso.TabIndex = 10;
 
-            // progressBar1
+            
             progressBar1.Location = new Point(25, 360);
             progressBar1.Name = "progressBar1";
             progressBar1.Size = new Size(590, 22);
             progressBar1.TabIndex = 11;
 
-            // lblRitmo
             lblRitmo.AutoSize = true;
             lblRitmo.ForeColor = Color.DarkBlue;
             lblRitmo.Location = new Point(25, 392);
@@ -137,7 +134,6 @@
             lblRitmo.Size = new Size(0, 15);
             lblRitmo.TabIndex = 12;
 
-            // lblPrediccion
             lblPrediccion.AutoSize = true;
             lblPrediccion.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblPrediccion.ForeColor = Color.DarkGreen;
@@ -146,10 +142,9 @@
             lblPrediccion.Size = new Size(0, 15);
             lblPrediccion.TabIndex = 13;
 
-            // errorProvider1
+         
             errorProvider1.ContainerControl = this;
 
-            // FrmHoras
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(640, 450);

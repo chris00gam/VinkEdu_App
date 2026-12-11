@@ -23,6 +23,7 @@ namespace VinkEdu_App.Datos
             cmd.Parameters.AddWithValue("@ci", ci);
             cmd.Parameters.AddWithValue("@nombre", nombre);
             cmd.Parameters.AddWithValue("@telefono", telefono);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
     }
