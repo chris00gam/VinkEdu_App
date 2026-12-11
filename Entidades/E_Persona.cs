@@ -1,5 +1,4 @@
-﻿using System;
-namespace VinkEdu.Entidades
+﻿namespace VinkEdu_App.Entidades
 {
     public class E_Persona
     {
@@ -27,14 +26,5 @@ namespace VinkEdu.Entidades
         {
             return Edad() < 18;
         }
-    }
-}
-using System.Collections.Generic;
-using System.Text;
-
-namespace VinkEdu_App.Entidades
-{
-    internal class E_Persona
-    {
     }
 }

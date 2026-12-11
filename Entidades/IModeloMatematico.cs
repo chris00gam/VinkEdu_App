@@ -1,4 +1,4 @@
-﻿namespace VinkEdu.Entidades
+﻿namespace VinkEdu_App.Entidades
 {
     // Interfaz: dice QUÉ debe hacer un modelo, no CÓMO
     public interface IModeloMatematico

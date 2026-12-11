@@ -1,4 +1,4 @@
-﻿namespace VinkEdu.Entidades
+﻿namespace VinkEdu_App.Entidades
 {
     // Clase abstracta: no se puede crear un "Participante" directo,
     // solo sus hijos: Voluntario, Pasante o Practicante.

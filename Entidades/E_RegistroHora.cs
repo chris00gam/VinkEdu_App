@@ -1,4 +1,4 @@
-﻿namespace VinkEdu.Entidades
+﻿namespace VinkEdu_App.Entidades
 {
     public class E_RegistroHora
     {
