@@ -26,7 +26,7 @@ namespace VinkEdu_App.Datos
                 "WHERE I.activo = 1 ORDER BY persona");
         }
 
-        // Para el ComboBox del formulario de horas
+     
         public DataTable ListarActivas()
         {
             return Consultar(
@@ -54,6 +54,7 @@ namespace VinkEdu_App.Datos
             cmd.Parameters.AddWithValue("@persona", idPersona);
             cmd.Parameters.AddWithValue("@tipo", idTipo);
             cmd.Parameters.AddWithValue("@meta", meta);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
 
@@ -63,10 +64,11 @@ namespace VinkEdu_App.Datos
             using SqlCommand cmd = new SqlCommand("UPDATE INSCRIPCIONES SET estado = @estado WHERE id_inscripcion = @id", con);
             cmd.Parameters.AddWithValue("@estado", estado);
             cmd.Parameters.AddWithValue("@id", id);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
 
-        // Eliminación lógica: no se borra, se desactiva
+       
         public bool Desactivar(int id)
         {
             using SqlConnection con = Conexion.ObtenerConexion();

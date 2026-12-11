@@ -18,6 +18,7 @@ namespace VinkEdu_App.Datos
         public bool Insertar(string ci, string nombre, string telefono)
         {
             using SqlConnection con = Conexion.ObtenerConexion();
+            con.Open();
             using SqlCommand cmd = new SqlCommand("INSERT INTO TUTORES (ci, nombre, telefono) VALUES (@ci, @nombre, @telefono)", con);
             cmd.Parameters.AddWithValue("@ci", ci);
             cmd.Parameters.AddWithValue("@nombre", nombre);

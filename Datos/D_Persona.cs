@@ -21,6 +21,8 @@ namespace VinkEdu_App.Datos
         public DataTable Buscar(string texto)
         {
             using SqlConnection con = Conexion.ObtenerConexion();
+            con.Open();
+
             string sql = "SELECT " + Columnas + " FROM PERSONAS WHERE nombre LIKE @t OR apellido LIKE @t OR ci LIKE @t";
             using SqlCommand cmd = new SqlCommand(sql, con);
             cmd.Parameters.AddWithValue("@t", "%" + texto + "%");
@@ -36,6 +38,7 @@ namespace VinkEdu_App.Datos
                          "VALUES (@ci, @nombre, @apellido, @telefono, @correo, @fnac, @ant, @fant, @tutor, @aut)";
             using SqlCommand cmd = new SqlCommand(sql, con);
             AgregarParametros(cmd, p);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
 
