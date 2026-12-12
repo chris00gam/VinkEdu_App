@@ -29,7 +29,7 @@ Autor: Christopher Matthew Gamboa Rivero.
 - Reportes: total y promedio de horas por persona, cantidad por tipo y personas con más horas.
 
 ## Cómo ejecutarlo
-1. Crear la base de datos en SQL Server ejecutando el script `VinkEdu_Script.sql`.
+1. Crear la base de datos en SQL Server ejecutando el script `VinkEduDB.sql` (crea la base, las 6 tablas y los datos de prueba).
 2. Revisar la cadena de conexión en `Datos/Conexion.cs`:
    `Server=localhost;Database=VinkEduDB;Trusted_Connection=True;TrustServerCertificate=True;`
 3. Abrir `VinkEdu_App.slnx` en Visual Studio y ejecutar con **F5**.
