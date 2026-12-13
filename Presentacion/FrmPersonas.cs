@@ -16,7 +16,7 @@ namespace VinkEdu_App.Presentacion
             this.CenterToScreen();
             CargarTutores();
             CargarPersonas();
-            MostrarEdad();
+            Limpiar();
         }
 
         private void CargarPersonas()

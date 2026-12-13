@@ -30,7 +30,7 @@ Autor: Christopher Matthew Gamboa Rivero.
 
 ## Cómo ejecutarlo
 1. Crear la base de datos en SQL Server ejecutando el script `VinkEduDB.sql` (crea la base, las 6 tablas y los datos de prueba).
-2. Revisar la cadena de conexión en `Datos/Conexion.cs`:
-   `Server=localhost;Database=VinkEduDB;Trusted_Connection=True;TrustServerCertificate=True;`
+2. Revisar la cadena de conexión en `Datos/Conexion.cs` y cambiar `Server=` por el nombre de tu servidor SQL:
+   `Server=LAPTOP-EJO6IT7G;Database=VinkEduDB;Trusted_Connection=True;TrustServerCertificate=True;`
 3. Abrir `VinkEdu_App.slnx` en Visual Studio y ejecutar con **F5**.
 4. Usuario de prueba: `admin`.

@@ -74,7 +74,8 @@ namespace VinkEdu_App.Datos
             using SqlConnection con = Conexion.ObtenerConexion();
             using SqlCommand cmd = new SqlCommand("UPDATE INSCRIPCIONES SET activo = 0 WHERE id_inscripcion = @id", con);
             cmd.Parameters.AddWithValue("@id", id);
-            return cmd.ExecuteNonQuery() > 0;
+            con.Open();
+                return cmd.ExecuteNonQuery() > 0;
         }
     }
 }

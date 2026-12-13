@@ -51,6 +51,7 @@ namespace VinkEdu_App.Datos
             using SqlCommand cmd = new SqlCommand(sql, con);
             AgregarParametros(cmd, p);
             cmd.Parameters.AddWithValue("@id", p.IdPersona);
+            con.Open();
             return cmd.ExecuteNonQuery() > 0;
         }
 
